@@ -2,13 +2,13 @@
 
 **Octave mist** · Add octave shimmer to a stereo wash.
 
-![Atlas 137 Octave mist CLAP editor with Rise, Grain, Sustain and Blend controls](docs/screenshot.png)
+![Atlas 137 Octave mist Cyanotype CLAP editor with Rise, Grain, Sustain and Blend controls](docs/screenshot.png)
 
 [More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
-Built from [Danial-k-f/Shimmer-Reverb](https://github.com/Danial-k-f/Shimmer-Reverb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+Built from [Danial-k-f/Shimmer-Reverb](https://github.com/Danial-k-f/Shimmer-Reverb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Cyanotype UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
 
 Upstream project description — Bare-bones no-GUI shimmer reverb fusing Faust ZitaRev with granular pitch layers
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-137-shimmer-reverb-linux-x86_64.clap.tar.gz` — extract `atlas-137-shimmer-reverb.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-137-shimmer-reverb-macos-arm64.clap.tar.gz` — extract `atlas-137-shimmer-reverb.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Cyanotype** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=137 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_137_shimmer_reverb.so` to `atlas-137-shimmer-reverb.clap`.
-On macOS, package `target/release/libatlas_137_shimmer_reverb.dylib` into `atlas-137-shimmer-reverb.clap/Contents/MacOS/atlas-137-shimmer-reverb`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
