@@ -1,10 +1,16 @@
 # atlas-137-shimmer-reverb
 
-Bare-bones no-GUI shimmer reverb fusing Faust ZitaRev with granular pitch layers
+**Octave mist** · Add octave shimmer to a stereo wash.
+
+![Atlas 137 Octave mist CLAP editor with Rise, Grain, Sustain and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Danial-k-f/Shimmer-Reverb](https://github.com/Danial-k-f/Shimmer-Reverb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Bare-bones no-GUI shimmer reverb fusing Faust ZitaRev with granular pitch layers
 
 ## Download (Linux & macOS CLAP)
 
