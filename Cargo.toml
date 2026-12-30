@@ -1,6 +1,6 @@
 [package]
 name = "atlas-137-shimmer-reverb"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Bare-bones no-GUI shimmer reverb fusing Faust ZitaRev with granular pitch layers"
